@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login Form</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f2f2f2;
+        }
+
+        .login-box {
+            width: 350px;
+            padding: 40px;
+            background: white;
+            border: 5px solid transparent;
+            border-image: linear-gradient(45deg, cyan, purple) 1;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 30px;
+            color: #222;
+        }
+
+        .input-box {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .input-box label {
+            font-size: 12px;
+        }
+
+        .input-box input {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-bottom: 1px solid #aaa;
+            outline: none;
+        }
+
+        .input-box i {
+            margin-right: 8px;
+            color: gray;
+        }
+
+        .forgot {
+            text-align: right;
+            font-size: 11px;
+            margin-bottom: 25px;
+        }
+
+        .forgot a {
+            text-decoration: none;
+            color: black;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 20px;
+            background: linear-gradient(to right, cyan, purple);
+            color: white;
+            cursor: pointer;
+        }
+
+        .social {
+            margin-top: 30px;
+        }
+
+        .social p {
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+
+        .social a {
+            display: inline-block;
+            width: 32px;
+            height: 32px;
+            line-height: 32px;
+            border-radius: 50%;
+            color: white;
+            margin: 5px;
+            text-decoration: none;
+        }
+
+        .facebook {
+            background: #1877f2;
+        }
+
+        .twitter {
+            background: #1da1f2;
+        }
+
+        .google {
+            background: #db4437;
+        }
+
+        .signup {
+            margin-top: 30px;
+            font-size: 12px;
+        }
+
+        .signup a {
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <h2>Login</h2>
+
+        <div class="input-box">
+            <label>Username</label>
+            <input type="text" placeholder="Enter your username">
+        </div>
+
+        <div class="input-box">
+            <label>Password</label>
+            <input type="password" placeholder="Enter your password">
+        </div>
+
+        <div class="forgot">
+            <a href="#">Forgot password?</a>
+        </div>
+
+        <button>LOGIN</button>
+
+        <div class="social">
+            <p>Or Sign Up Using</p>
+
+            <a href="#" class="facebook">
+                <i class="fa fa-facebook"></i>
+            </a>
+
+            <a href="#" class="twitter">
+                <i class="fa fa-twitter"></i>
+            </a>
+
+            <a href="#" class="google">
+                <i class="fa fa-google"></i>
+            </a>
+        </div>
+
+        <div class="signup">
+            <p>Or Sign Up Using</p>
+            <a href="#">SIGN UP</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
